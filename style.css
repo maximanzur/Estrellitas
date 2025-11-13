@@ -1,0 +1,85 @@
+body {
+  font-family: 'Lato', sans-serif; /* Aplicar Lato como fuente principal */
+  background: #7b1268; /* Color de fallback */
+  background: linear-gradient(to bottom, #7b1268, #5a0d4c); /* Púrpura a púrpura más oscuro */
+  min-height: 100vh; /* Asegura que el degradado cubra toda la altura */
+  color: #7b1268;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+}
+
+h1,h3 {
+  color: #fdcf00;
+}
+
+.logo-container {
+  width: 100%;
+  background-color: #fdcf00;      /* fondo que contraste con la página */
+  padding: 15px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;        /* centra el logo horizontalmente */
+  align-items: center;            /* centra verticalmente si es necesario */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  }
+
+.logo-container img {
+  height: 80px; /* ajustá según tu logo */
+}
+
+
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 90%;
+  max-width: 600px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+th {
+  background: #7b1268;
+  color: #fdcf00;
+}
+
+td.nums {
+  /* Nuevo: Añadir Flexbox a la celda contenedora */
+  display: flex;
+  /* Nuevo: Asegura que los ítems permanezcan en una sola línea */
+  flex-wrap: nowrap; 
+  /* Nuevo: Centra los números horizontalmente si hay espacio extra */
+  justify-content: center;
+}
+
+td.nums span {
+  /* Dejamos display: inline-block o podemos quitarlo, 
+     ya que flexbox maneja la disposición */
+  display: inline-block; 
+  background: #7b1268;
+  color: #FFFF50;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 5px 10px;
+  margin: 2px;
+  /* Nuevo: Garantiza que no se reduzcan de tamaño si la celda es muy pequeña */
+  flex-shrink: 0; 
+}
+
+tr:nth-child(even) {
+  background: #d8b5d2;
+}
+
+/* Nuevo: Para manejar el desbordamiento de la tabla en pantallas pequeñas */
+#tabla-container {
+  overflow-x: auto; /* Permite el desplazamiento horizontal si el contenido es muy ancho */
+  -webkit-overflow-scrolling: touch; /* Mejora el desplazamiento en iOS */
+}
